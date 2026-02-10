@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\reposetory\\productreposetory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:reposetory\\productreposetory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\asp.net core with angular.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:asp.net core with angular.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\migrations\\20260210173817_crud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:migrations\\20260210173817_crud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|d:\\vamsi\\gitprojects2\\asp.net core with angular\\ecommerce-application\\asp.net core with angular\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F45E971C-CACC-B536-903E-6588F0B1DD81}|Asp.net core with angular.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:43:03.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductReposetory.cs",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Reposetory\\ProductReposetory.cs",
+              "RelativeDocumentMoniker": "Reposetory\\ProductReposetory.cs",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Reposetory\\ProductReposetory.cs",
+              "RelativeToolTip": "Reposetory\\ProductReposetory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T21:06:06.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:34:44.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T18:11:59.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Asp.net core with angular.csproj",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Asp.net core with angular.csproj",
+              "RelativeDocumentMoniker": "Asp.net core with angular.csproj",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Asp.net core with angular.csproj",
+              "RelativeToolTip": "Asp.net core with angular.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-08T21:03:49.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T20:04:06.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260210173817_crud.cs",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Migrations\\20260210173817_crud.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260210173817_crud.cs",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Migrations\\20260210173817_crud.cs",
+              "RelativeToolTip": "Migrations\\20260210173817_crud.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T17:38:17.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Model\\Product.cs",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Model\\Product.cs",
+              "RelativeToolTip": "Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:05:04.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\vamsi\\Gitprojects2\\ASP.NET CORE with Angular\\Ecommerce-application\\Asp.net core with angular\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-08T17:57:41.623Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
